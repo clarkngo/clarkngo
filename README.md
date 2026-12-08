@@ -178,8 +178,8 @@ Free, CC BY 4.0 student sites for City University of Seattle's AI courses — le
   - Designed and deployed RAG-based search, recommendation and chat systems with MLOps (FastAPI, MLflow, Ollama/Gemma, ChromaDB, GitHub Actions, Amazon EC2).
   - Building the hands-on curriculum for the School of Technology and Computing's AI courses (AI 410–440), published as open CC BY 4.0 sites.
 
-- **Founder & Admin, cityuseattle GitHub Organization** | City University of Seattle *(Jul 2019 - Present)*
-  - Created and run the university's GitHub org: GitHub Classroom assignments, Codespaces labs and open course sites for 500+ members across 20,000+ repositories.
+- **Founder, cityuseattle GitHub Organization** | City University of Seattle *(Founded Jul 2019)*
+  - Created the university's GitHub org and ran it through its growth: GitHub Classroom assignments, Codespaces labs and open course sites, now 500+ members across 20,000+ repositories.
 
 - **Software Engineer II** | eBay Inc. *(Aug 2021 - Sep 2023 | San Jose, CA)*
   - Brought deployment and change data from ServiceNow into Control Center, cutting the time to correlate a metric drop with a recent change from hours to minutes.
