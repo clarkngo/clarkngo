@@ -1,9 +1,156 @@
-- 👋 Hi, I’m @clarkngo
-- 👀 Computer Vision, Machine Learning, Large Language Models, Frontend, Backend, CI/CD
-- 💞️ I’m looking to collaborate on ... Cool fun projects!
-- 📫 How to reach me ... 
+<div align="center">
 
-<!---
-clarkngo/clarkngo is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+  # Hi there, I'm Clark Ngo
+
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=8B5CF6&center=true&vCenter=true&width=600&lines=Software+Architect+%26+AI+Engineer;Agentic+AI+%7C+RAG+%7C+MLOps+%26+AgentOps;Building+AI+courses+%40+City+University+of+Seattle;I+build+things%2C+ship+them%2C+then+explain+how+they+work" alt="Typing SVG" />
+  </a>
+
+  <p align="center">
+    <b>Seattle, WA</b> •
+    <a href="https://clarkngo.github.io/">clarkngo.github.io</a> •
+    <a href="https://clarkngo.github.io/playground/">Playground (30+ live projects)</a>
+  </p>
+
+  <p align="center">
+    <a href="https://clarkngo.github.io/" target="_blank">
+      <img src="https://img.shields.io/badge/Website-clarkngo.github.io-6A11CB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" />
+    </a>
+    <a href="https://clarkngo.github.io/playground/" target="_blank">
+      <img src="https://img.shields.io/badge/Playground-30%2B_live_projects-8B5CF6?style=for-the-badge&logo=githubpages&logoColor=white" alt="Playground" />
+    </a>
+    <a href="https://clarkngo.github.io/cityu-contributions/" target="_blank">
+      <img src="https://img.shields.io/badge/CityU-Contributions-C8102E?style=for-the-badge&logo=bookstack&logoColor=white" alt="CityU Contributions" />
+    </a>
+    <a href="https://github.com/clarkngo">
+      <img src="https://img.shields.io/badge/GitHub-clarkngo-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+    </a>
+  </p>
+</div>
+
+---
+
+### About Me
+
+- Software architect and AI engineer: ex-eBay (Software Engineer II, ad-systems observability and A/B-testing monitoring), now building AI systems and AI courses at **City University of Seattle**.
+- I design hands-on AI curriculum — agents, RAG, guardrails, MLOps/AgentOps, digital twins — where every lab runs in **GitHub Codespaces** on free tiers.
+- I keep 30+ projects running in public because the best way to learn is to ship. Most of them are interactive explainers: if I learned it, I tried to make it clickable.
+- Off the keyboard: I coach volleyball, make pixel art, and play too many board games.
+
+---
+
+### Tech Stack & Skills
+
+#### Languages
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="SQL" />
+  <img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white" alt="Bash" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
+</p>
+
+#### Agentic AI, RAG & ML
+<p>
+  <img src="https://img.shields.io/badge/Google_ADK-4285F4?style=flat-square&logo=google&logoColor=white" alt="Google ADK" />
+  <img src="https://img.shields.io/badge/MCP-000000?style=flat-square&logo=anthropic&logoColor=white" alt="MCP" />
+  <img src="https://img.shields.io/badge/A2A-34A853?style=flat-square&logo=google&logoColor=white" alt="A2A" />
+  <img src="https://img.shields.io/badge/RAG-Architecture-blueviolet?style=flat-square" alt="RAG" />
+  <img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" alt="Ollama" />
+  <img src="https://img.shields.io/badge/ChromaDB-FF6446?style=flat-square" alt="ChromaDB" />
+  <img src="https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white" alt="MLflow" />
+  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
+  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV" />
+  <img src="https://img.shields.io/badge/MuJoCo-1F2937?style=flat-square" alt="MuJoCo" />
+</p>
+
+#### Frameworks & Backend
+<p>
+  <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React" />
+  <img src="https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React Native" />
+  <img src="https://img.shields.io/badge/Svelte-FF3E00?style=flat-square&logo=svelte&logoColor=white" alt="Svelte" />
+  <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" alt="Flask" />
+  <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express" />
+  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot" />
+  <img src="https://img.shields.io/badge/Spring_Cloud-6DB33F?style=flat-square&logo=spring&logoColor=white" alt="Spring Cloud" />
+</p>
+
+#### Cloud, DevOps & Data
+<p>
+  <img src="https://img.shields.io/badge/AWS_(EC2,_RDS)-232F3E?style=flat-square&logo=amazonaws&logoColor=white" alt="AWS" />
+  <img src="https://img.shields.io/badge/GitHub_Codespaces-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub Codespaces" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white" alt="Jenkins" />
+  <img src="https://img.shields.io/badge/Elasticsearch-005571?style=flat-square&logo=elasticsearch&logoColor=white" alt="Elasticsearch" />
+  <img src="https://img.shields.io/badge/OpenSearch-005EB8?style=flat-square&logo=opensearch&logoColor=white" alt="OpenSearch" />
+  <img src="https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white" alt="RabbitMQ" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white" alt="Grafana" />
+</p>
+
+#### AI Engineering Tools
+<p>
+  <img src="https://img.shields.io/badge/Claude_Code-D97706?style=flat-square&logo=anthropic&logoColor=white" alt="Claude Code" />
+  <img src="https://img.shields.io/badge/GitHub_Copilot-000000?style=flat-square&logo=githubcopilot&logoColor=white" alt="GitHub Copilot" />
+  <img src="https://img.shields.io/badge/Gemini-4285F4?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini" />
+  <img src="https://img.shields.io/badge/Antigravity-1A73E8?style=flat-square&logo=google&logoColor=white" alt="Antigravity" />
+</p>
+
+---
+
+### Open Courses I Build
+
+Free, CC BY 4.0 student sites for City University of Seattle's AI courses — lessons, hands-on guides, and in-browser simulators.
+
+| Course | What students build | Site |
+| :--- | :--- | :--- |
+| [**AI 410: AI Engineering**](https://github.com/cityuseattle/ai410) | Agents, RAG, guardrails and evaluation, ending in a term project they defend in an interview. | [Live site](https://cityuseattle.github.io/ai410/) |
+| [**AI 430: MLOps & AgentOps**](https://github.com/clarkngo/ai430) | Shipping, monitoring and operating ML models and agents in production. | [Repo](https://github.com/clarkngo/ai430) |
+| [**AI 440: Digital Twins & Physical AI**](https://github.com/clarkngo/ai440) | A browser robot twin (MuJoCo-WASM) with a hidden plant and ROS-style nodes — no GPU required. | [Repo](https://github.com/clarkngo/ai440) |
+| [**AI 410 Sample Term Project**](https://github.com/clarkngo/ai410-term-project) | A worked example: agent + RAG + guardrails + mobile, with an interview-style defense guide. | [Live site](https://clarkngo.github.io/ai410-term-project/) |
+
+---
+
+### Featured Projects
+
+| Project | Description | Tech Stack |
+| :--- | :--- | :--- |
+| [**Pipeline Lab**](https://github.com/clarkngo/pipeline-lab) | Follow one question through tokens, embeddings, retrieval and generation, with real small models running in the browser. | `Svelte` `Transformers.js` `RAG` |
+| [**Change Radar**](https://github.com/clarkngo/change-radar) | Correlate alerts with recent deploys, config changes and feature-flag flips — inspired by the change-tracking app I built features for at eBay. [Live demo](https://clarkngo.github.io/change-radar/) | `TypeScript` `Observability` |
+| [**System Design Field Training**](https://github.com/clarkngo/system-design-field-training) | Learn system design by living through it: 10 interactive incidents based on real public postmortems. [Live demo](https://clarkngo.github.io/system-design-field-training/) | `HTML` `JavaScript` |
+| [**AI Security Atlas**](https://github.com/clarkngo/ai-sec-atlas) | Interactive threat-modeling map from adversarial vectors through vulnerabilities to guardrails, covering agentic MCP workflows, RAG pipelines and LLM apps. [Live demo](https://clarkngo.github.io/ai-sec-atlas/) | `TypeScript` `Threat Modeling` |
+| [**Py-Threat-Atlas**](https://github.com/clarkngo/py-threat-atlas) | Threat models as code with OWASP pytm across traditional, cloud, AI and agentic systems. [Live demo](https://clarkngo.github.io/py-threat-atlas/) | `Python` `OWASP pytm` |
+| [**Cauldron Control**](https://github.com/clarkngo/cauldron-control) | A browser game that teaches OT/ICS security through potion brewing: the dashboard is a view, not the truth. [Play](https://clarkngo.github.io/cauldron-control/) | `HTML` `JavaScript` `OT Security` |
+| [**Tells**](https://github.com/clarkngo/tells) | Pattern recognition for coding interviews: train the first 30 seconds of a DSA or system-design problem — spot the tell, name the pattern. [Live demo](https://clarkngo.github.io/tells/) | `TypeScript` |
+| [**Anatomy Of**](https://github.com/clarkngo/anatomy-of) | Labeled, interactive isometric breakdowns of things, from real objects to abstract ideas. [Live demo](https://clarkngo.github.io/anatomy-of/) | `SVG` `TypeScript` |
+| [**How Systems Work**](https://github.com/clarkngo/how-systems-work) | Interactive architecture diagrams — trace each request step by step through systems like a RAG application. [Live demo](https://clarkngo.github.io/how-systems-work/) | `JavaScript` |
+
+➡️ **More:** 30+ live projects in the [Playground](https://clarkngo.github.io/playground/).
+
+---
+
+### Experience Highlights
+
+- **AI Engineer & Course Developer** | City University of Seattle *(Jan 2024 - Present | Seattle, WA)*
+  - Designed and deployed RAG-based search, recommendation and chat systems with MLOps (FastAPI, MLflow, Ollama/Gemma, ChromaDB, GitHub Actions, Amazon EC2).
+  - Building the hands-on curriculum for the School of Technology and Computing's AI courses (AI 410–440), published as open CC BY 4.0 sites.
+
+- **Software Engineer II** | eBay Inc. *(Aug 2021 - Sep 2023 | San Jose, CA)*
+  - Brought deployment and change data from ServiceNow into Control Center, cutting the time to correlate a metric drop with a recent change from hours to minutes.
+  - Reduced code duplication from ~20% to ~5% by splitting monolith logic into Spring Boot microservices and shared libraries.
+  - Built Spring Batch pipelines into Elasticsearch/OpenSearch; on-call for advertising systems with RCA via Grafana and alerting.
+
+- **Software Engineer** | Worldwide American *(Jan 2021 - Jul 2021 | Cleveland, OH)*
+  - Architected a Spring Cloud microservices platform (gateway, discovery, config) with RabbitMQ, AWS RDS and EC2; cut backend response time by 80% with async processing and caching.
+
+---
+
+<div align="center">
+  <sub>Volleyball 🏐 · Pixel art 🎨 · Board games 🎲 — I build things, ship them, and then explain how they work.</sub>
+</div>
