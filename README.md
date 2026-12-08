@@ -7,6 +7,7 @@
   <a href="https://clarkngo.github.io/playground/"><img src="https://img.shields.io/badge/playground-30%2B_live_projects-8B5CF6?style=flat-square&labelColor=0F0720" alt="Playground" /></a>
   <a href="https://clarkngo.github.io/research/"><img src="https://img.shields.io/badge/research-publications-A78BFA?style=flat-square&labelColor=0F0720" alt="Research" /></a>
   <a href="https://clarkngo.github.io/cityu-contributions/"><img src="https://img.shields.io/badge/cityu-contributions-C4B5FD?style=flat-square&labelColor=0F0720" alt="CityU Contributions" /></a>
+  <a href="https://www.linkedin.com/in/clarkngo/"><img src="https://img.shields.io/badge/linkedin-in%2Fclarkngo-0A66C2?style=flat-square&labelColor=0F0720&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://github.com/cityuseattle"><img src="https://img.shields.io/badge/founder-cityuseattle_org-E9D5FF?style=flat-square&labelColor=0F0720&logo=github&logoColor=white" alt="Founder of the cityuseattle GitHub org" /></a>
 </p>
 
