@@ -22,8 +22,8 @@
     <a href="https://clarkngo.github.io/cityu-contributions/" target="_blank">
       <img src="https://img.shields.io/badge/CityU-Contributions-C8102E?style=for-the-badge&logo=bookstack&logoColor=white" alt="CityU Contributions" />
     </a>
-    <a href="https://github.com/clarkngo">
-      <img src="https://img.shields.io/badge/GitHub-clarkngo-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+    <a href="https://github.com/cityuseattle">
+      <img src="https://img.shields.io/badge/Founder-cityuseattle_org-181717?style=for-the-badge&logo=github&logoColor=white" alt="Founder of the cityuseattle GitHub org" />
     </a>
   </p>
 </div>
@@ -33,6 +33,7 @@
 ### About Me
 
 - Software architect and AI engineer: ex-eBay (Software Engineer II, ad-systems observability and A/B-testing monitoring), now building AI systems and AI courses at **City University of Seattle**.
+- Founder and creator of the [**cityuseattle**](https://github.com/cityuseattle) GitHub organization (2019): the home for City University of Seattle's GitHub Classroom courses, with 500+ members and 20,000+ repositories.
 - I design hands-on AI curriculum — agents, RAG, guardrails, MLOps/AgentOps, digital twins — where every lab runs in **GitHub Codespaces** on free tiers.
 - I keep 30+ projects running in public because the best way to learn is to ship. Most of them are interactive explainers: if I learned it, I tried to make it clickable.
 - Off the keyboard: I coach volleyball, make pixel art, and play too many board games.
@@ -131,7 +132,43 @@ Free, CC BY 4.0 student sites for City University of Seattle's AI courses — le
 | [**Anatomy Of**](https://github.com/clarkngo/anatomy-of) | Labeled, interactive isometric breakdowns of things, from real objects to abstract ideas. [Live demo](https://clarkngo.github.io/anatomy-of/) | `SVG` `TypeScript` |
 | [**How Systems Work**](https://github.com/clarkngo/how-systems-work) | Interactive architecture diagrams — trace each request step by step through systems like a RAG application. [Live demo](https://clarkngo.github.io/how-systems-work/) | `JavaScript` |
 
-➡️ **More:** 30+ live projects in the [Playground](https://clarkngo.github.io/playground/).
+<details>
+<summary><b>More projects (click to expand)</b></summary>
+
+#### AI & Tools
+- [**Agent Development**](https://clarkngo.github.io/agent-development/): twelve step-by-step Google ADK walkthroughs, from a first agent to looping multi-agent pipelines, plus A2A, MCP and AWS Strands experiments.
+- [**The Harness Era**](https://clarkngo.github.io/the-harness-era/): a plain-language tour of how chatbots became agents, and why the model is only half the product.
+- [**Agentic Blueprints**](https://clarkngo.github.io/agentic-blueprints/): design patterns and blueprints for agentic AI systems.
+- [**Scaling for AI Safety**](https://clarkngo.github.io/scaling-for-ai-safety/): beginner-friendly prototypes for multi-agent AI safety: a simulated-agent testbed and a log-evaluation pipeline.
+- [**Applied AI Field Guide**](https://clarkngo.github.io/applied-ai-field-guide/): using AI with good judgment in real business and teaching work.
+- [**Problem Atlas**](https://clarkngo.github.io/problem-atlas/): from industry to role to task, ending in an AI, process, automation or requirements-gap diagnosis.
+- [**Prompt Builder**](https://clarkngo.github.io/prompt-builder/) · [**Site Blueprint**](https://clarkngo.github.io/site-blueprint/) · [**AI Hub**](https://clarkngo.github.io/AI-Hub/) · [**Vibe Coding**](https://clarkngo.github.io/vibe-coding/)
+
+#### Systems & Engineering
+- [**System Design Atlas**](https://clarkngo.github.io/sysdesign-atlas/): challenges, solutions and blockers for common scale scenarios.
+- [**System Design RPG**](https://clarkngo.github.io/sysdesign-rpg/): a turn-based RPG where you battle scaling bosses with architecture.
+- [**Microservices**](https://clarkngo.github.io/microservices/): exploring microservices architecture.
+- [**ScriptedOT**](https://clarkngo.github.io/scripted-ot/): ten OT/ICS security modules, each a familiar film scene decoded by Purdue level, root cause and IEC 62443 runbook.
+
+#### Courses & Learning
+- [**MathMatrix AI**](https://clarkngo.github.io/math-matrix-ai/): a 10-module interactive course on the math behind data science.
+- [**Orbit**](https://clarkngo.github.io/orbit/): a learning map shaped like a solar system; master a node to light the path outward.
+- [**Skill Tree**](https://clarkngo.github.io/skill-tree/): everything I know, laid out as a JRPG skill tree.
+- [**Guided Readings**](https://clarkngo.github.io/guided-readings/): interactive companions for working through a book alongside the text.
+- [**Tuklas**](https://clarkngo.github.io/tuklas/): a mentorship platform with AI-powered matching (*tuklas* means "discover" in Filipino).
+- [**Wok & Talk**](https://clarkngo.github.io/wok-and-talk/): learn restaurant Mandarin by eating your way through Chinese restaurants.
+
+#### Writing & Explainers
+- [**Thought Engine**](https://clarkngo.github.io/thought-engine/): articles on AI infrastructure, agentic systems and higher education.
+- [**Paper Explained**](https://clarkngo.github.io/paper-explained/) · [**Infographics**](https://clarkngo.github.io/infographics/) · [**Presentations**](https://clarkngo.github.io/presentations/) · [**Ebooks**](https://clarkngo.github.io/ebooks/) · [**My Learning Notes**](https://clarkngo.github.io/my-learning-notes/)
+
+#### Games & Hobbies
+- [**HazardMons**](https://clarkngo.github.io/hazard-mons/) · [**Legacy of the Monolith**](https://clarkngo.github.io/legacy-of-the-monolith-web/) · [**Forward Deployed Game**](https://clarkngo.github.io/forward-deployed-game-web/)
+- [**Volleyball**](https://clarkngo.github.io/volleyball/) · [**Volleyball CV Lab**](https://clarkngo.github.io/volleyball-cv-lab/) · [**Board Games**](https://clarkngo.github.io/board-games/) · [**Workouts**](https://clarkngo.github.io/workouts/) · [**Wild Rift Tactics**](https://clarkngo.github.io/wild-rift-tactics/)
+
+</details>
+
+➡️ **Everything else:** 30+ live projects in the [Playground](https://clarkngo.github.io/playground/) and on [clarkngo.github.io](https://clarkngo.github.io/).
 
 ---
 
@@ -140,6 +177,9 @@ Free, CC BY 4.0 student sites for City University of Seattle's AI courses — le
 - **AI Engineer & Course Developer** | City University of Seattle *(Jan 2024 - Present | Seattle, WA)*
   - Designed and deployed RAG-based search, recommendation and chat systems with MLOps (FastAPI, MLflow, Ollama/Gemma, ChromaDB, GitHub Actions, Amazon EC2).
   - Building the hands-on curriculum for the School of Technology and Computing's AI courses (AI 410–440), published as open CC BY 4.0 sites.
+
+- **Founder & Admin, cityuseattle GitHub Organization** | City University of Seattle *(Jul 2019 - Present)*
+  - Created and run the university's GitHub org: GitHub Classroom assignments, Codespaces labs and open course sites for 500+ members across 20,000+ repositories.
 
 - **Software Engineer II** | eBay Inc. *(Aug 2021 - Sep 2023 | San Jose, CA)*
   - Brought deployment and change data from ServiceNow into Control Center, cutting the time to correlate a metric drop with a recent change from hours to minutes.
