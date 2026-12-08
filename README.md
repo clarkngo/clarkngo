@@ -35,16 +35,24 @@ I founded the [cityuseattle](https://github.com/cityuseattle) GitHub organizatio
 **AI stack:** Google ADK · MCP · A2A · RAG · Ollama · ChromaDB · MLflow · MuJoCo<br />
 **Daily tools:** Claude Code · GitHub Copilot · Gemini · Antigravity · Codespaces
 
-### 📚 Courses I build in the open
+### 📚 Free courses
 
-Free, CC BY 4.0 student sites for City University of Seattle's AI courses — lessons, hands-on guides, and in-browser simulators.
+[**64 free, self-paced courses**](https://clarkngo.github.io/courses/) for complete beginners, taught through real-world projects. No fluff, open access, CC BY 4.0. They span 11 categories: AI fluency, AI & machine learning, software development, IT & cloud, business & strategy, teaching, skilled trades and more.
 
-| Course | What students build | Site |
-| :--- | :--- | :--- |
-| [**AI 410: AI Engineering**](https://github.com/cityuseattle/ai410) | Agents, RAG, guardrails and evaluation, ending in a term project they defend in an interview. | [Live site](https://cityuseattle.github.io/ai410/) |
-| [**AI 430: MLOps & AgentOps**](https://github.com/clarkngo/ai430) | Shipping, monitoring and operating ML models and agents in production. | [Repo](https://github.com/clarkngo/ai430) |
-| [**AI 440: Digital Twins & Physical AI**](https://github.com/clarkngo/ai440) | A browser robot twin (MuJoCo-WASM) with a hidden plant and ROS-style nodes — no GPU required. | [Repo](https://github.com/clarkngo/ai440) |
-| [**AI 410 Sample Term Project**](https://github.com/clarkngo/ai410-term-project) | A worked example: agent + RAG + guardrails + mobile, with an interview-style defense guide. | [Live site](https://clarkngo.github.io/ai410-term-project/) |
+<table>
+<tr>
+  <td width="33%" valign="top">✨ <b><a href="https://clarkngo.github.io/courses/ai-fundamentals/">AI Fundamentals</a></b><br /><sub>Using AI at work: how it works, prompts that get useful results, and responsible use.</sub><br /><sub><code>13 lessons</code></sub></td>
+  <td width="33%" valign="top">🧭 <b><a href="https://clarkngo.github.io/courses/ai-fluency-foundations/">AI Fluency: Foundations</a></b><br /><sub>The 4D framework: Delegation, Description, Discernment and Diligence.</sub><br /><sub><code>11 lessons</code></sub></td>
+  <td width="33%" valign="top">⌨️ <b><a href="https://clarkngo.github.io/courses/ai-fluency-claude-code/">AI Fluency for Claude Code</a></b><br /><sub>Working with a coding agent: what to hand off, how to brief it, how to review its diffs.</sub><br /><sub><code>11 lessons</code></sub></td>
+</tr>
+<tr>
+  <td width="33%" valign="top">🛡️ <b><a href="https://clarkngo.github.io/courses/secure-agentic-ai/">Secure Agentic AI</a></b><br /><sub>Risks, guardrails and governance for deploying autonomous AI agents.</sub><br /><sub><code>24 lessons</code></sub></td>
+  <td width="33%" valign="top">🤖 <b><a href="https://clarkngo.github.io/courses/physical-ai/">Physical AI</a></b><br /><sub>AI beyond software: robotics and machines that sense, decide and act.</sub><br /><sub><code>24 lessons</code></sub></td>
+  <td width="33%" valign="top">🏡 <b><a href="https://clarkngo.github.io/courses/everyday-ai-older-adults/">Everyday AI for Older Adults</a></b><br /><sub>A patient, plain-English guide to AI tools, and to the AI scams that target older adults.</sub><br /><sub><code>12 lessons</code></sub></td>
+</tr>
+</table>
+
+➡️ **Browse all 64:** [clarkngo.github.io/courses](https://clarkngo.github.io/courses/)
 
 ---
 
