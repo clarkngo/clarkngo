@@ -176,15 +176,24 @@ Free, CC BY 4.0 student sites for City University of Seattle's AI courses — le
 
 - **Student Worker** | City University of Seattle *(Jan 2024 - Present | Seattle, WA)*
   - Designed and deployed RAG-based search, recommendation and chat systems with MLOps (FastAPI, MLflow, Ollama/Gemma, ChromaDB, GitHub Actions, Amazon EC2).
+  - Designed a multi-agent framework with Google ADK and a custom Model Context Protocol (MCP) implementation: a supervisor agent coordinating specialized retrieval, summarization and reasoning agents for research workflows.
+  - Designed the **AI Hub**, a micro-frontend platform hosting AI-native apps (AI-Unplugged, AI-Storybooks, AI-Tools), part of a public portfolio of 30+ shipped projects used as a teaching and research resource.
   - Building the hands-on curriculum for the School of Technology and Computing's AI courses (AI 410–440), published as open CC BY 4.0 sites.
 
 - **Software Engineer II** | eBay Inc. *(Aug 2021 - Sep 2023 | San Jose, CA)*
-  - Brought deployment and change data from ServiceNow into Control Center, cutting the time to correlate a metric drop with a recent change from hours to minutes.
+  - Brought deployment and change data from ServiceNow into Control Center, cutting the time to correlate a metric drop with a recent change from hours to under 10 minutes (sometimes seconds).
   - Reduced code duplication from ~20% to ~5% by splitting monolith logic into Spring Boot microservices and shared libraries.
   - Built Spring Batch pipelines into Elasticsearch/OpenSearch; on-call for advertising systems with RCA via Grafana and alerting.
 
 - **Software Engineer** | Worldwide American *(Jan 2021 - Jul 2021 | Cleveland, OH)*
   - Architected a Spring Cloud microservices platform (gateway, discovery, config) with RabbitMQ, AWS RDS and EC2; cut backend response time by 80% with async processing and caching.
+
+- **Amazon AWS Military Apprenticeship Program Manager** | City University of Seattle *(Jan 2020 - Mar 2021 | Seattle, WA)*
+  - Ran the yearly 17-week AWS apprenticeship for military veterans and spouses (Linux, networking, databases, programming, full-stack web); 93% of participants moved on to on-the-job training with AWS.
+  - Saved $72,000 over two years (40% of the operating budget) by restructuring instructor and TA workload; led 5 instructors and 5 teaching assistants and the course development.
+
+- **Computer Science Instructor** | School of Technology & Computing, City University of Seattle *(Jan 2020 - Mar 2021 | Seattle, WA)*
+  - Taught full-stack web development (MEAN), Python and machine learning, TypeScript/JavaScript, Linux system administration, databases and networking, cybersecurity, IT service management, and low-code development (Mendix).
 
 ---
 
