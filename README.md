@@ -22,6 +22,9 @@
     <a href="https://clarkngo.github.io/cityu-contributions/" target="_blank">
       <img src="https://img.shields.io/badge/CityU-Contributions-C8102E?style=for-the-badge&logo=bookstack&logoColor=white" alt="CityU Contributions" />
     </a>
+    <a href="https://clarkngo.github.io/research/" target="_blank">
+      <img src="https://img.shields.io/badge/Research-Publications-0E7490?style=for-the-badge&logo=googlescholar&logoColor=white" alt="Research" />
+    </a>
     <a href="https://github.com/cityuseattle">
       <img src="https://img.shields.io/badge/Founder-cityuseattle_org-181717?style=for-the-badge&logo=github&logoColor=white" alt="Founder of the cityuseattle GitHub org" />
     </a>
@@ -194,6 +197,41 @@ Free, CC BY 4.0 student sites for City University of Seattle's AI courses — le
 
 - **Computer Science Instructor** | School of Technology & Computing, City University of Seattle *(Jan 2020 - Mar 2021 | Seattle, WA)*
   - Taught full-stack web development (MEAN), Python and machine learning, TypeScript/JavaScript, Linux system administration, databases and networking, cybersecurity, IT service management, and low-code development (Mendix).
+
+---
+
+### Research
+
+Full list with tags and status: [**clarkngo.github.io/research**](https://clarkngo.github.io/research/)
+
+#### Publications & Proceedings
+- **Threat Model on Google ADK Agents: An OWASP Agentic Security Initiative Perspective.** Ngo, C., & Chung, S. *29th CISSE Colloquium*, Seattle University, 2025.
+- **Enterprise AI Course: Cloud-Based Full-Stack DevSecOps with Retrieval-Augmented Generation.** Ngo, C., & Chung, S. *Proceedings of UKC 2024*, San Francisco, p. 238.
+- **Decreasing the Barrier to Entry for an Open-Source Full-Stack Web Development.** Ngo, C., Chang, J., & Chung, S. *ISCAP Proceedings*, Vol. 14, 2021.
+- **Serverless Computing Architecture Security and Quality Analysis for Back-end Development.** Ngo, C., Wang, P., Tran, T. K., & Chung, S. *Journal of the Colloquium for Information Systems Security Education*, 7(1), 2020.
+- **Crossing the Chasm between FinTech and Finance Professionals: A Grounded Analysis of Blockchain, Cloud Computing, and Serverless Development.** Chung, S., Wang, P., Ngo, C., & Tran, T. K. *ICOAF*, 2019.
+
+#### In Progress
+- **Beyond Bloom's Pyramid:** sociomateriality, CEAU and authentic learning in the age of generative AI (with Jim O'Farrell), planned for ACBSP 2027.
+- **Agent-Poison:** benchmarking indirect prompt-injection attacks and defenses on open-weight AI agents.
+- **Who Gets Asked to Think?** An audit of AI coding assistants' explanations for novice programmers in English and Taglish.
+- **MathMatrix AI:** an AI-assisted interactive curriculum for the mathematical foundations of data science.
+
+---
+
+### Contributions to CityU
+
+Two chapters at City University of Seattle (2018–2021, 2024–present). Details: [**CityU Contributions portfolio**](https://clarkngo.github.io/cityu-contributions/)
+
+- **Amazon AWS Military Apprenticeship:** ran two 17-week cohorts for veterans and military spouses; 40 of 43 (93%) moved on to AWS teams as systems developers, and the program saved $72K (40%) over two years.
+- **AI Hub & multi-agent framework:** a RAG + MCP + Google ADK platform powering three student-facing AI apps ([AI Hub](https://clarkngo.github.io/AI-Hub/)).
+- **AI course authorship:** AI 410 Applied AI Engineering (a 10-week build from one API call to a deployed, observable AI system), plus the open AI 430 and AI 440 sites.
+- **Enterprise AI course:** a graduate course bringing RAG into full-stack DevSecOps, published at UKC 2024.
+- **Playground:** a public library of interactive lessons and reference implementations, with several modules used inside CityU courses ([Playground](https://clarkngo.github.io/playground/)).
+- **Student research:** co-authored the first student-track presentation from the School of Technology & Computing at CISSE (Las Vegas, 2019).
+- **Tuklas:** 1st place at the Net Impact SET Competition (Nov 2024) for an AI-matched mentorship platform ([Tuklas](https://clarkngo.github.io/tuklas/)).
+- **Workshops:** AI Engineer Quickstart (RAG, MLOps, FastAPI + Ollama), Mobile Full Stack Development, KOCSEA Vibe AI Coding Camp, and Data Structures & Algorithms with Python.
+- **Founder of the [cityuseattle](https://github.com/cityuseattle) GitHub organization** (2019).
 
 ---
 
