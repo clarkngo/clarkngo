@@ -1,114 +1,40 @@
-<div align="center">
-
-  # Hi there, I'm Clark Ngo
-
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=8B5CF6&center=true&vCenter=true&width=600&lines=Software+Architect+%26+AI+Engineer;Agentic+AI+%7C+RAG+%7C+MLOps+%26+AgentOps;Building+AI+courses+%40+City+University+of+Seattle;I+build+things%2C+ship+them%2C+then+explain+how+they+work" alt="Typing SVG" />
-  </a>
-
-  <p align="center">
-    <b>Seattle, WA</b> •
-    <a href="https://clarkngo.github.io/">clarkngo.github.io</a> •
-    <a href="https://clarkngo.github.io/playground/">Playground (30+ live projects)</a>
-  </p>
-
-  <p align="center">
-    <a href="https://clarkngo.github.io/" target="_blank">
-      <img src="https://img.shields.io/badge/Website-clarkngo.github.io-6A11CB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" />
-    </a>
-    <a href="https://clarkngo.github.io/playground/" target="_blank">
-      <img src="https://img.shields.io/badge/Playground-30%2B_live_projects-8B5CF6?style=for-the-badge&logo=githubpages&logoColor=white" alt="Playground" />
-    </a>
-    <a href="https://clarkngo.github.io/cityu-contributions/" target="_blank">
-      <img src="https://img.shields.io/badge/CityU-Contributions-C8102E?style=for-the-badge&logo=bookstack&logoColor=white" alt="CityU Contributions" />
-    </a>
-    <a href="https://clarkngo.github.io/research/" target="_blank">
-      <img src="https://img.shields.io/badge/Research-Publications-0E7490?style=for-the-badge&logo=googlescholar&logoColor=white" alt="Research" />
-    </a>
-    <a href="https://github.com/cityuseattle">
-      <img src="https://img.shields.io/badge/Founder-cityuseattle_org-181717?style=for-the-badge&logo=github&logoColor=white" alt="Founder of the cityuseattle GitHub org" />
-    </a>
-  </p>
-</div>
-
----
-
-### About Me
-
-- Software architect and AI engineer: ex-eBay (Software Engineer II, ad-systems observability and A/B-testing monitoring), now building AI systems and AI courses at **City University of Seattle**.
-- Founder of the [**cityuseattle**](https://github.com/cityuseattle) GitHub organization (2019).
-- I design hands-on AI curriculum — agents, RAG, guardrails, MLOps/AgentOps, digital twins — where every lab runs in **GitHub Codespaces** on free tiers.
-- I keep 30+ projects running in public because the best way to learn is to ship. Most of them are interactive explainers: if I learned it, I tried to make it clickable.
-- Off the keyboard: I coach volleyball, make pixel art, and play too many board games.
-
----
-
-### Tech Stack & Skills
-
-#### Languages
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="SQL" />
-  <img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white" alt="Bash" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
+<p align="center">
+  <img src="assets/banner.svg" alt="Clark Ngo. Software Architect and AI Engineer, Seattle. I build things, ship them, and then explain how they work." width="100%" />
 </p>
 
-#### Agentic AI, RAG & ML
-<p>
-  <img src="https://img.shields.io/badge/Google_ADK-4285F4?style=flat-square&logo=google&logoColor=white" alt="Google ADK" />
-  <img src="https://img.shields.io/badge/MCP-000000?style=flat-square&logo=anthropic&logoColor=white" alt="MCP" />
-  <img src="https://img.shields.io/badge/A2A-34A853?style=flat-square&logo=google&logoColor=white" alt="A2A" />
-  <img src="https://img.shields.io/badge/RAG-Architecture-blueviolet?style=flat-square" alt="RAG" />
-  <img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" alt="Ollama" />
-  <img src="https://img.shields.io/badge/ChromaDB-FF6446?style=flat-square" alt="ChromaDB" />
-  <img src="https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white" alt="MLflow" />
-  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
-  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV" />
-  <img src="https://img.shields.io/badge/MuJoCo-1F2937?style=flat-square" alt="MuJoCo" />
+<p align="center">
+  <a href="https://clarkngo.github.io/"><img src="https://img.shields.io/badge/website-clarkngo.github.io-6A11CB?style=flat-square&labelColor=0F0720" alt="Website" /></a>
+  <a href="https://clarkngo.github.io/playground/"><img src="https://img.shields.io/badge/playground-30%2B_live_projects-8B5CF6?style=flat-square&labelColor=0F0720" alt="Playground" /></a>
+  <a href="https://clarkngo.github.io/research/"><img src="https://img.shields.io/badge/research-publications-A78BFA?style=flat-square&labelColor=0F0720" alt="Research" /></a>
+  <a href="https://clarkngo.github.io/cityu-contributions/"><img src="https://img.shields.io/badge/cityu-contributions-C4B5FD?style=flat-square&labelColor=0F0720" alt="CityU Contributions" /></a>
+  <a href="https://github.com/cityuseattle"><img src="https://img.shields.io/badge/founder-cityuseattle_org-E9D5FF?style=flat-square&labelColor=0F0720&logo=github&logoColor=white" alt="Founder of the cityuseattle GitHub org" /></a>
 </p>
 
-#### Frameworks & Backend
+### 🕹️ Hi, I'm Clark
+
+I spent two years shipping ad-systems tooling at **eBay**, and now I build AI systems and AI courses at **City University of Seattle**. My habit: whenever I learn something, I try to turn it into something you can click on. That's how I ended up with 30+ live explainers, simulators and games, and why every lab I write runs in **GitHub Codespaces** on free tiers.
+
+I founded the [cityuseattle](https://github.com/cityuseattle) GitHub organization in 2019.
+
+### 📍 Right now
+
+- 🎓 Building the hands-on AI courses (AI 410–440): agents, RAG, guardrails, MLOps/AgentOps, digital twins.
+- 🔐 Benchmarking prompt-injection attacks on open-weight agents ([Agent-Poison](https://github.com/clarkngo/agent-poison)).
+- 📝 Writing *Beyond Bloom's Pyramid* with Jim O'Farrell for ACBSP 2027.
+- 🏐 Coaching volleyball on weekends.
+
+### 🎒 Inventory
+
 <p>
-  <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React" />
-  <img src="https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React Native" />
-  <img src="https://img.shields.io/badge/Svelte-FF3E00?style=flat-square&logo=svelte&logoColor=white" alt="Svelte" />
-  <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" alt="Flask" />
-  <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express" />
-  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot" />
-  <img src="https://img.shields.io/badge/Spring_Cloud-6DB33F?style=flat-square&logo=spring&logoColor=white" alt="Spring Cloud" />
+  <img src="https://skillicons.dev/icons?i=py,ts,js,java,react,svelte,vite,fastapi,flask,spring,nodejs,express&perline=12" alt="Python, TypeScript, JavaScript, Java, React, Svelte, Vite, FastAPI, Flask, Spring, Node.js, Express" />
+  <br />
+  <img src="https://skillicons.dev/icons?i=aws,docker,githubactions,linux,elasticsearch,rabbitmq,mysql,mongodb,grafana,jenkins,sklearn,opencv&perline=12" alt="AWS, Docker, GitHub Actions, Linux, Elasticsearch, RabbitMQ, MySQL, MongoDB, Grafana, Jenkins, scikit-learn, OpenCV" />
 </p>
 
-#### Cloud, DevOps & Data
-<p>
-  <img src="https://img.shields.io/badge/AWS_(EC2,_RDS)-232F3E?style=flat-square&logo=amazonaws&logoColor=white" alt="AWS" />
-  <img src="https://img.shields.io/badge/GitHub_Codespaces-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub Codespaces" />
-  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white" alt="Jenkins" />
-  <img src="https://img.shields.io/badge/Elasticsearch-005571?style=flat-square&logo=elasticsearch&logoColor=white" alt="Elasticsearch" />
-  <img src="https://img.shields.io/badge/OpenSearch-005EB8?style=flat-square&logo=opensearch&logoColor=white" alt="OpenSearch" />
-  <img src="https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white" alt="RabbitMQ" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white" alt="Grafana" />
-</p>
+**AI stack:** Google ADK · MCP · A2A · RAG · Ollama · ChromaDB · MLflow · MuJoCo<br />
+**Daily tools:** Claude Code · GitHub Copilot · Gemini · Antigravity · Codespaces
 
-#### AI Engineering Tools
-<p>
-  <img src="https://img.shields.io/badge/Claude_Code-D97706?style=flat-square&logo=anthropic&logoColor=white" alt="Claude Code" />
-  <img src="https://img.shields.io/badge/GitHub_Copilot-000000?style=flat-square&logo=githubcopilot&logoColor=white" alt="GitHub Copilot" />
-  <img src="https://img.shields.io/badge/Gemini-4285F4?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini" />
-  <img src="https://img.shields.io/badge/Antigravity-1A73E8?style=flat-square&logo=google&logoColor=white" alt="Antigravity" />
-</p>
-
----
-
-### Open Courses I Build
+### 📚 Courses I build in the open
 
 Free, CC BY 4.0 student sites for City University of Seattle's AI courses — lessons, hands-on guides, and in-browser simulators.
 
@@ -121,19 +47,25 @@ Free, CC BY 4.0 student sites for City University of Seattle's AI courses — le
 
 ---
 
-### Featured Projects
+### 🛠️ Things I've shipped
 
-| Project | Description | Tech Stack |
-| :--- | :--- | :--- |
-| [**Pipeline Lab**](https://github.com/clarkngo/pipeline-lab) | Follow one question through tokens, embeddings, retrieval and generation, with real small models running in the browser. | `Svelte` `Transformers.js` `RAG` |
-| [**Change Radar**](https://github.com/clarkngo/change-radar) | Correlate alerts with recent deploys, config changes and feature-flag flips — inspired by the change-tracking app I built features for at eBay. [Live demo](https://clarkngo.github.io/change-radar/) | `TypeScript` `Observability` |
-| [**System Design Field Training**](https://github.com/clarkngo/system-design-field-training) | Learn system design by living through it: 10 interactive incidents based on real public postmortems. [Live demo](https://clarkngo.github.io/system-design-field-training/) | `HTML` `JavaScript` |
-| [**AI Security Atlas**](https://github.com/clarkngo/ai-sec-atlas) | Interactive threat-modeling map from adversarial vectors through vulnerabilities to guardrails, covering agentic MCP workflows, RAG pipelines and LLM apps. [Live demo](https://clarkngo.github.io/ai-sec-atlas/) | `TypeScript` `Threat Modeling` |
-| [**Py-Threat-Atlas**](https://github.com/clarkngo/py-threat-atlas) | Threat models as code with OWASP pytm across traditional, cloud, AI and agentic systems. [Live demo](https://clarkngo.github.io/py-threat-atlas/) | `Python` `OWASP pytm` |
-| [**Cauldron Control**](https://github.com/clarkngo/cauldron-control) | A browser game that teaches OT/ICS security through potion brewing: the dashboard is a view, not the truth. [Play](https://clarkngo.github.io/cauldron-control/) | `HTML` `JavaScript` `OT Security` |
-| [**Tells**](https://github.com/clarkngo/tells) | Pattern recognition for coding interviews: train the first 30 seconds of a DSA or system-design problem — spot the tell, name the pattern. [Live demo](https://clarkngo.github.io/tells/) | `TypeScript` |
-| [**Anatomy Of**](https://github.com/clarkngo/anatomy-of) | Labeled, interactive isometric breakdowns of things, from real objects to abstract ideas. [Live demo](https://clarkngo.github.io/anatomy-of/) | `SVG` `TypeScript` |
-| [**How Systems Work**](https://github.com/clarkngo/how-systems-work) | Interactive architecture diagrams — trace each request step by step through systems like a RAG application. [Live demo](https://clarkngo.github.io/how-systems-work/) | `JavaScript` |
+<table>
+<tr>
+  <td width="33%" valign="top">🧪 <b><a href="https://github.com/clarkngo/pipeline-lab">Pipeline Lab</a></b><br /><sub>Follow one question through tokens, embeddings, retrieval and generation, with real small models running in the browser.</sub><br /><sub><code>Svelte · Transformers.js · RAG</code></sub><br /><sub><a href="https://github.com/clarkngo/pipeline-lab">code</a></sub></td>
+  <td width="33%" valign="top">📡 <b><a href="https://github.com/clarkngo/change-radar">Change Radar</a></b><br /><sub>Correlate alerts with recent deploys, config changes and feature-flag flips — inspired by the change-tracking app I built features for at eBay.</sub><br /><sub><code>TypeScript · Observability</code></sub><br /><sub><a href="https://github.com/clarkngo/change-radar">code</a> · <a href="https://clarkngo.github.io/change-radar/">live</a></sub></td>
+  <td width="33%" valign="top">🚨 <b><a href="https://github.com/clarkngo/system-design-field-training">System Design Field Training</a></b><br /><sub>Learn system design by living through it.</sub><br /><sub><code>HTML · JavaScript</code></sub><br /><sub><a href="https://github.com/clarkngo/system-design-field-training">code</a> · <a href="https://clarkngo.github.io/system-design-field-training/">live</a></sub></td>
+</tr>
+<tr>
+  <td width="33%" valign="top">🛡️ <b><a href="https://github.com/clarkngo/ai-sec-atlas">AI Security Atlas</a></b><br /><sub>Interactive threat-modeling map from adversarial vectors through vulnerabilities to guardrails, covering agentic MCP workflows, RAG pipelines and LLM apps.</sub><br /><sub><code>TypeScript · Threat Modeling</code></sub><br /><sub><a href="https://github.com/clarkngo/ai-sec-atlas">code</a> · <a href="https://clarkngo.github.io/ai-sec-atlas/">live</a></sub></td>
+  <td width="33%" valign="top">🐍 <b><a href="https://github.com/clarkngo/py-threat-atlas">Py-Threat-Atlas</a></b><br /><sub>Threat models as code with OWASP pytm across traditional, cloud, AI and agentic systems.</sub><br /><sub><code>Python · OWASP pytm</code></sub><br /><sub><a href="https://github.com/clarkngo/py-threat-atlas">code</a> · <a href="https://clarkngo.github.io/py-threat-atlas/">live</a></sub></td>
+  <td width="33%" valign="top">⚗️ <b><a href="https://github.com/clarkngo/cauldron-control">Cauldron Control</a></b><br /><sub>A browser game that teaches OT/ICS security through potion brewing.</sub><br /><sub><code>HTML · JavaScript · OT Security</code></sub><br /><sub><a href="https://github.com/clarkngo/cauldron-control">code</a> · <a href="https://clarkngo.github.io/cauldron-control/">play</a></sub></td>
+</tr>
+<tr>
+  <td width="33%" valign="top">🎯 <b><a href="https://github.com/clarkngo/tells">Tells</a></b><br /><sub>Pattern recognition for coding interviews.</sub><br /><sub><code>TypeScript</code></sub><br /><sub><a href="https://github.com/clarkngo/tells">code</a> · <a href="https://clarkngo.github.io/tells/">live</a></sub></td>
+  <td width="33%" valign="top">🔩 <b><a href="https://github.com/clarkngo/anatomy-of">Anatomy Of</a></b><br /><sub>Labeled, interactive isometric breakdowns of things, from real objects to abstract ideas.</sub><br /><sub><code>SVG · TypeScript</code></sub><br /><sub><a href="https://github.com/clarkngo/anatomy-of">code</a> · <a href="https://clarkngo.github.io/anatomy-of/">live</a></sub></td>
+  <td width="33%" valign="top">🧭 <b><a href="https://github.com/clarkngo/how-systems-work">How Systems Work</a></b><br /><sub>Interactive architecture diagrams — trace each request step by step through systems like a RAG application.</sub><br /><sub><code>JavaScript</code></sub><br /><sub><a href="https://github.com/clarkngo/how-systems-work">code</a> · <a href="https://clarkngo.github.io/how-systems-work/">live</a></sub></td>
+</tr>
+</table>
 
 <details>
 <summary><b>More projects (click to expand)</b></summary>
@@ -175,7 +107,7 @@ Free, CC BY 4.0 student sites for City University of Seattle's AI courses — le
 
 ---
 
-### Experience Highlights
+### 🗺️ Experience
 
 - **Student Worker** | City University of Seattle *(Jan 2024 - Present | Seattle, WA)*
   - Designed and deployed RAG-based search, recommendation and chat systems with MLOps (FastAPI, MLflow, Ollama/Gemma, ChromaDB, GitHub Actions, Amazon EC2).
@@ -200,7 +132,7 @@ Free, CC BY 4.0 student sites for City University of Seattle's AI courses — le
 
 ---
 
-### Research
+### 🔬 Research
 
 Full list with tags and status: [**clarkngo.github.io/research**](https://clarkngo.github.io/research/)
 
@@ -219,7 +151,7 @@ Full list with tags and status: [**clarkngo.github.io/research**](https://clarkn
 
 ---
 
-### Contributions to CityU
+### 🏫 Contributions to CityU
 
 Two chapters at City University of Seattle (2018–2021, 2024–present). Details: [**CityU Contributions portfolio**](https://clarkngo.github.io/cityu-contributions/)
 
@@ -235,6 +167,29 @@ Two chapters at City University of Seattle (2018–2021, 2024–present). Detail
 
 ---
 
+### 📊 Stats
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=clarkngo&theme=tokyonight&hide_border=true&background=0F0720&ring=A855F7&fire=C4B5FD&currStreakLabel=E9D5FF" alt="GitHub streak stats for clarkngo" height="170" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=clarkngo&theme=tokyonight" alt="GitHub stats for clarkngo" height="170" />
+</p>
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=clarkngo&theme=tokyonight" alt="Repos per language" height="165" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=clarkngo&theme=tokyonight" alt="Most-committed languages" height="165" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=clarkngo&theme=tokyonight&utcOffset=-8" alt="When I commit" height="165" />
+</p>
+
+---
+
+### 🏐 Off the keyboard
+
+- **Volleyball coach** for 15+ years: Sammamish High School varsity (King County 2A champions 2021 and 2022), Cedarcrest High School, and earlier in Manila.
+- **Before software:** five years as a Mandarin financial analyst at Thomson Reuters and S&P Capital IQ, which is why finance keeps showing up in my research.
+- **Languages:** English, Filipino, Hokkien and Mandarin.
+- Pixel art, board games, and a past life as a club and radio DJ.
+
+---
+
 <div align="center">
-  <sub>Volleyball 🏐 · Pixel art 🎨 · Board games 🎲 — I build things, ship them, and then explain how they work.</sub>
+  <sub>Thanks for stopping by. Press ▶ on anything in the <a href="https://clarkngo.github.io/playground/">Playground</a>.</sub>
 </div>
