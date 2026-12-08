@@ -33,7 +33,7 @@
 ### About Me
 
 - Software architect and AI engineer: ex-eBay (Software Engineer II, ad-systems observability and A/B-testing monitoring), now building AI systems and AI courses at **City University of Seattle**.
-- Founder and creator of the [**cityuseattle**](https://github.com/cityuseattle) GitHub organization (2019): the home for City University of Seattle's GitHub Classroom courses, with 500+ members and 20,000+ repositories.
+- Founder of the [**cityuseattle**](https://github.com/cityuseattle) GitHub organization (2019).
 - I design hands-on AI curriculum — agents, RAG, guardrails, MLOps/AgentOps, digital twins — where every lab runs in **GitHub Codespaces** on free tiers.
 - I keep 30+ projects running in public because the best way to learn is to ship. Most of them are interactive explainers: if I learned it, I tried to make it clickable.
 - Off the keyboard: I coach volleyball, make pixel art, and play too many board games.
@@ -174,12 +174,9 @@ Free, CC BY 4.0 student sites for City University of Seattle's AI courses — le
 
 ### Experience Highlights
 
-- **Student Worker: AI Engineering & Course Development** | City University of Seattle *(Jan 2024 - Present | Seattle, WA)*
+- **Student Worker** | City University of Seattle *(Jan 2024 - Present | Seattle, WA)*
   - Designed and deployed RAG-based search, recommendation and chat systems with MLOps (FastAPI, MLflow, Ollama/Gemma, ChromaDB, GitHub Actions, Amazon EC2).
   - Building the hands-on curriculum for the School of Technology and Computing's AI courses (AI 410–440), published as open CC BY 4.0 sites.
-
-- **Founder, cityuseattle GitHub Organization** | City University of Seattle *(Founded Jul 2019)*
-  - Created the university's GitHub org and ran it through its growth: GitHub Classroom assignments, Codespaces labs and open course sites, now 500+ members across 20,000+ repositories.
 
 - **Software Engineer II** | eBay Inc. *(Aug 2021 - Sep 2023 | San Jose, CA)*
   - Brought deployment and change data from ServiceNow into Control Center, cutting the time to correlate a metric drop with a recent change from hours to minutes.
