@@ -174,7 +174,7 @@ Free, CC BY 4.0 student sites for City University of Seattle's AI courses — le
 
 ### Experience Highlights
 
-- **AI Engineer & Course Developer** | City University of Seattle *(Jan 2024 - Present | Seattle, WA)*
+- **Student Worker: AI Engineering & Course Development** | City University of Seattle *(Jan 2024 - Present | Seattle, WA)*
   - Designed and deployed RAG-based search, recommendation and chat systems with MLOps (FastAPI, MLflow, Ollama/Gemma, ChromaDB, GitHub Actions, Amazon EC2).
   - Building the hands-on curriculum for the School of Technology and Computing's AI courses (AI 410–440), published as open CC BY 4.0 sites.
 
