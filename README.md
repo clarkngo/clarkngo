@@ -49,7 +49,7 @@ I founded the [cityuseattle](https://github.com/cityuseattle) GitHub organizatio
 
 [**65 free, self-paced courses**](https://clarkngo.github.io/courses/) for complete beginners, taught through real-world projects. No fluff, open access, CC BY 4.0. They span 11 categories: AI fluency, AI & machine learning, software development, IT & cloud, business & strategy, teaching, skilled trades and more.
 
-🆕 **New:** [**Your GitHub Profile README**](https://clarkngo.github.io/courses/github-profile-readme/): build a profile page like this one, from the special repo to a custom banner, in 10 lessons.
+🆕 **New:** [**Your GitHub Profile README**](https://clarkngo.github.io/courses/github-profile-readme/): build a profile page like this one, from the special repo to a custom banner to building it with AI, in 12 lessons.
 
 <table>
 <tr>
