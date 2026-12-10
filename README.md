@@ -37,13 +37,28 @@ I founded the [cityuseattle](https://github.com/cityuseattle) GitHub organizatio
 
 ### 🏅 Credentials
 
-<p>
-  <a href="https://coursera.org/share/aaeb3b012428f3c43e1ad9f2b0421b58"><img src="https://clarkngo.github.io/badges/badges/google-ai-professional-certificate.png" alt="Google AI Professional Certificate" height="90" /></a>
-  <a href="https://www.credly.com/badges/39bbb210-3a77-497b-9dee-cbb47991a584/public_url"><img src="https://clarkngo.github.io/badges/badges/aws-academy-accredited-educator.png" alt="AWS Academy Accredited Educator" height="90" /></a>
-  <a href="https://clarkngo.github.io/badges/certificates/google-pm-national-university-ceu.pdf"><img src="https://clarkngo.github.io/badges/badges/google-project-management-certificate-of-completion.png" alt="Google Project Management Certificate" height="90" /></a>
-</p>
+<table>
+  <tr>
+    <td align="center" colspan="3"><b>Current</b></td>
+    <td align="center" colspan="2"><b>Past</b></td>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://coursera.org/share/aaeb3b012428f3c43e1ad9f2b0421b58"><img src="https://clarkngo.github.io/badges/badges/google-ai-professional-certificate.png" alt="Google AI Professional Certificate" height="90" /></a></td>
+    <td align="center"><a href="https://www.credly.com/badges/39bbb210-3a77-497b-9dee-cbb47991a584/public_url"><img src="https://clarkngo.github.io/badges/badges/aws-academy-accredited-educator.png" alt="AWS Academy Accredited Educator" height="90" /></a></td>
+    <td align="center"><a href="https://clarkngo.github.io/badges/certificates/google-pm-national-university-ceu.pdf"><img src="https://clarkngo.github.io/badges/badges/google-project-management-certificate-of-completion.png" alt="Google Project Management Certificate" height="90" /></a></td>
+    <td align="center"><a href="https://www.credly.com/badges/d7526a0e-5699-488a-8913-752706f5689b/public_url"><img src="https://clarkngo.github.io/badges/badges/aws-cloud-practitioner-certification.png" alt="AWS Certified Cloud Practitioner, 2020 to 2023 (expired)" height="90" /></a></td>
+    <td align="center"><a href="https://www.credly.com/badges/5e7d6f78-bdd4-4066-9df0-958cbaa524b2/public_url"><img src="https://clarkngo.github.io/badges/badges/comptia-linux-plus-certification.png" alt="CompTIA Linux+, 2020 to 2023 (expired)" height="90" /></a></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>Google AI<br />Professional</sub></td>
+    <td align="center"><sub>AWS Academy<br />Accredited Educator</sub></td>
+    <td align="center"><sub>Google Project<br />Management</sub></td>
+    <td align="center"><sub>AWS Cloud Practitioner<br />2020–2023</sub></td>
+    <td align="center"><sub>CompTIA Linux+<br />2020–2023</sub></td>
+  </tr>
+</table>
 
-<sub>Past certifications: <a href="https://www.credly.com/badges/d7526a0e-5699-488a-8913-752706f5689b/public_url">AWS Certified Cloud Practitioner</a> (2020–2023) · <a href="https://www.credly.com/badges/5e7d6f78-bdd4-4066-9df0-958cbaa524b2/public_url">CompTIA Linux+</a> (2020–2023) · All badges: <a href="https://clarkngo.github.io/badges/">clarkngo.github.io/badges</a></sub>
+<sub>All badges and certificates: <a href="https://clarkngo.github.io/badges/">clarkngo.github.io/badges</a></sub>
 
 ### 📚 Free courses
 
